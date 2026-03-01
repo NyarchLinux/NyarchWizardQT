@@ -18,7 +18,20 @@ Kirigami.ScrollablePage {
     title: pageTitle
 
     ColumnLayout {
+        anchors.left: parent.left
+        anchors.right: parent.right
+        
+        // Ensure the layout takes up at least the whole viewable height on the welcome page
+        property real minHeight: wizardPage.height - wizardPage.topPadding - wizardPage.bottomPadding
+        height: isWelcomePage ? Math.max(implicitHeight, minHeight) : implicitHeight
+
         spacing: Kirigami.Units.largeSpacing
+
+        // Spacer for vertically centering welcome page
+        Item {
+            visible: isWelcomePage
+            Layout.fillHeight: true
+        }
 
         // Page header with icon
         Item {
