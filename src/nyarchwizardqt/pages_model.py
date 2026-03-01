@@ -300,7 +300,7 @@ PAGES = [
             },
             {
                 "title": "Marknote",
-                "subtitle": "Marknote is a note-taking app that lets you create rich text notes organized into customizable notebooks.",
+                "subtitle": "Create rich text notes organized into customizable notebooks.",
                 "icon": "marknote",
                 "appId": "org.kde.marknote"
             },
