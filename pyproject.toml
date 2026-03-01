@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moe.nyarchlinux.wizardqt"
+version = "0.1.0"
+description = "Nyarch Wizard - A KDE Kirigami welcome wizard for Nyarch Linux"
+readme = "README.md"
+license = { text = "GPL-3.0-or-later" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Nyarch Linux" }
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+  "Environment :: X11 Applications :: Qt",
+  "Intended Audience :: End Users/Desktop"
+]
+
+[project.scripts]
+nyarchwizardqt = "nyarchwizardqt.app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+nyarchwizardqt = ["qml/*.qml", "pictures/*.png", "pictures/*.svg", "pictures/*.webp"]
+
+[tool.setuptools.data-files]
+"share/applications" = ["moe.nyarchlinux.wizardqt.desktop"]
+"share/metainfo" = ["moe.nyarchlinux.wizardqt.metainfo.xml"]
+"share/icons/hicolor/scalable/apps" = ["moe.nyarchlinux.wizardqt.svg"]

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Nyarch Wizard
+GenericName=Post-installation Wizard
+Comment=Discover and install recommended applications for Nyarch Linux
+Exec=nyarchwizardqt
+Icon=moe.nyarchlinux.wizardqt
+Categories=Qt;KDE;Utility;System;
+StartupNotify=true
+X-KDE-FormFactor=desktop;tablet;handset;

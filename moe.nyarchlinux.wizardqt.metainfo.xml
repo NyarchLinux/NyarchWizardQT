@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>moe.nyarchlinux.wizardqt</id>
+  <name>Nyarch Wizard</name>
+  <summary>Discover and install recommended applications for Nyarch Linux</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="moe.nyarchlinux">
+    <name>Nyarch Linux</name>
+  </developer>
+  <description>
+    <p>Nyarch Wizard is a post-installation welcome wizard that helps you discover and install recommended Linux applications.</p>
+    <p>Built with Kirigami for seamless KDE Plasma integration, it presents curated app categories including Office, Gaming, Communication, Audio, Image Editing, Video Editing, Development Tools, Note Taking, and Utilities.</p>
+  </description>
+  <url type="homepage">https://nyarchlinux.moe</url>
+  <launchable type="desktop-id">moe.nyarchlinux.wizardqt.desktop</launchable>
+  <provides>
+    <binary>nyarchwizardqt</binary>
+  </provides>
+  <releases>
+    <release version="0.1.0" date="2026-02-28">
+      <description>
+        <p>Initial release of Nyarch Wizard for KDE Plasma</p>
+      </description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1" />
+</component>

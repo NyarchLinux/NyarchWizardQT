@@ -1,0 +1,7 @@
+include README.md
+include LICENSE.txt
+include moe.nyarchlinux.wizardqt.desktop
+include moe.nyarchlinux.wizardqt.metainfo.xml
+include moe.nyarchlinux.wizardqt.svg
+recursive-include src/nyarchwizardqt/qml *.qml
+recursive-include src/nyarchwizardqt/pictures *.png *.svg *.webp
