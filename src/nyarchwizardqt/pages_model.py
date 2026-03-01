@@ -294,7 +294,7 @@ PAGES = [
             },
             {
                 "title": "KleverNotes",
-                "subtitle": "Note taking and management application. Supports handwritten and markdown notes.",
+                "subtitle": "Note taking and management with handwritten and markdown notes.",
                 "icon": "klevernotes",
                 "appId": "org.kde.klevernotes"
             },
