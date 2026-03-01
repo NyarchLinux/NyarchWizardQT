@@ -46,6 +46,10 @@ Kirigami.ScrollablePage {
                     Layout.preferredHeight: isWelcomePage ? Kirigami.Units.gridUnit * 12 : Kirigami.Units.gridUnit * 6
                     Layout.alignment: Qt.AlignHCenter
                     fillMode: Image.PreserveAspectFit
+                    mipmap: true
+                    smooth: true
+                    sourceSize.width: isWelcomePage ? 512 : 256
+                    sourceSize.height: isWelcomePage ? 512 : 256
                 }
 
                 // Title

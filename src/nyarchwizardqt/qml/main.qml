@@ -123,11 +123,15 @@ Kirigami.ApplicationWindow {
             spacing: Kirigami.Units.largeSpacing
 
             Image {
-                source: picturesPath + "/nyarchwitch.png"
+                source: picturesPath + "/nyarchwitch.svg"
                 Layout.preferredWidth: Kirigami.Units.gridUnit * 8
                 Layout.preferredHeight: Kirigami.Units.gridUnit * 8
                 Layout.alignment: Qt.AlignHCenter
                 fillMode: Image.PreserveAspectFit
+                mipmap: true
+                smooth: true
+                sourceSize.width: 256
+                sourceSize.height: 256
             }
 
             Kirigami.Heading {
