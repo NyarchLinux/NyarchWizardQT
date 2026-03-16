@@ -43,26 +43,29 @@ Kirigami.ScrollablePage {
                 anchors.centerIn: parent
                 spacing: Kirigami.Units.largeSpacing
 
-                // Icon - use custom image for welcome page, theme icon for others
+                // Icon - use custom image for welcome page
                 Image {
                     id: pageIconImage
-                    visible: isWelcomePage || pageIcon.endsWith("-symbolic")
-                    source: {
-                        if (isWelcomePage) {
-                            return picturesPath + "/nyarchwitch.svg"
-                        } else if (pageIcon.endsWith("-symbolic")) {
-                            return picturesPath + "/" + pageIcon + ".svg"
-                        }
-                        return ""
-                    }
-                    Layout.preferredWidth: isWelcomePage ? Kirigami.Units.gridUnit * 12 : Kirigami.Units.gridUnit * 6
-                    Layout.preferredHeight: isWelcomePage ? Kirigami.Units.gridUnit * 12 : Kirigami.Units.gridUnit * 6
+                    visible: isWelcomePage
+                    source: isWelcomePage ? picturesPath + "/nyarchwitch.svg" : ""
+                    Layout.preferredWidth: Kirigami.Units.gridUnit * 12
+                    Layout.preferredHeight: Kirigami.Units.gridUnit * 12
                     Layout.alignment: Qt.AlignHCenter
                     fillMode: Image.PreserveAspectFit
                     mipmap: true
                     smooth: true
-                    sourceSize.width: isWelcomePage ? 512 : 256
-                    sourceSize.height: isWelcomePage ? 512 : 256
+                    sourceSize.width: 512
+                    sourceSize.height: 512
+                }
+
+                // Themeable icon for other pages
+                Kirigami.Icon {
+                    visible: !isWelcomePage && pageIcon.endsWith("-symbolic")
+                    source: (!isWelcomePage && pageIcon.endsWith("-symbolic")) ? picturesPath + "/" + pageIcon + ".svg" : ""
+                    isMask: true
+                    Layout.preferredWidth: Kirigami.Units.gridUnit * 6
+                    Layout.preferredHeight: Kirigami.Units.gridUnit * 6
+                    Layout.alignment: Qt.AlignHCenter
                 }
 
                 // Title
